@@ -1,0 +1,26 @@
+
+Start Program
+  ↓
+Initialize current directory to user's working directory
+  ↓
+Display prompt (e.g. "> ")
+  ↓
+Read user input
+  ↓
+Parse input into command + arguments
+  ↓
+Match command:
+    ├── ls → list directory
+    ├── cd → change directory
+    ├── info → show file details
+    ├── copy/move/delete → file operations
+    ├── search → find files
+    ├── history → show past commands
+    ├── exit → quit program
+  ↓
+Execute the selected function
+  ↓
+Log command to history file
+  ↓
+Loop until "exit"
+

@@ -1,0 +1,14 @@
+
+| Command             | Description                     | Example                |
+| ------------------- | ------------------------------- | ---------------------- |
+| `ls`                | List current directory contents | `ls`                   |
+| `cd <path>`         | Change directory                | `cd src`               |
+| `info <file>`       | Show details about a file       | `info main.c`          |
+| `copy <src> <dest>` | Copy a file                     | `copy main.c backup.c` |
+| `move <src> <dest>` | Move or rename a file           | `move notes.txt docs/` |
+| `delete <file>`     | Remove a file                   | `delete temp.txt`      |
+| `search <name>`     | Search for file recursively     | `search report.txt`    |
+| `history`           | Show command history            | `history`              |
+| `help`              | Show all commands               | `help`                 |
+| `exit`              | Quit the program                | `exit`                 |
+

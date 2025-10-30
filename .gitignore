@@ -1,0 +1,12 @@
+# Object files
+*.o
+
+# Executables
+*.out
+*.exe
+
+# IDE files
+.vscode/
+
+# Logs
+*.log
